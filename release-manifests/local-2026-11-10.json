@@ -1,0 +1,31 @@
+{
+  "snapshot": "2026-11-10",
+  "project": "button-wheel",
+  "status": "prerelease local-work snapshot",
+  "artifacts": [
+    {
+      "path": "build-release/button-wheel",
+      "size": 22352,
+      "sha256": "7068f7a6dbe6833a02854286bfc25ec7bdb17c582855bbe1d09964a182222865"
+    },
+    {
+      "path": "build-release/button-wheel-overlay",
+      "size": 38888,
+      "sha256": "46753149d98269cf8159d23fd5c9f3fcc1f2ff6facca14f24abd3efcd5f9b788"
+    },
+    {
+      "path": "build-release/launcher-touch-select",
+      "size": 17424,
+      "sha256": "69bb54ae5f3cfb8b1f42268477a6f839fac1e39dd6bbe5c1fc4f9de9f6e5cd5e"
+    }
+  ],
+  "checks": [
+    {
+      "job": "button-wheel",
+      "passed": true,
+      "command": "make BUILD_DIR=build-release CFLAGS=\"-O2 -DNDEBUG -Wall -Wextra\" -j2"
+    }
+  ],
+  "notes": [],
+  "runtime": "Linux x86_64 dynamic system libraries for ELF binaries; .exe cross-compiled Windows x64; APK preview/debug; OXT platform independent. Source/API compatibility and hardware behavior are not implied by compilation."
+}
